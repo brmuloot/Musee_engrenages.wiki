@@ -1,0 +1,17 @@
+Welcome to the Musee_engrenages wiki!
+
+In order to install the code, start by opening an Anaconda prompt.
+
+Type conda activate Brief10 to activate your environment.
+
+Clone the code in a dedicated directory in your computer, and thanks to the cd command, move in your Anaconda prompt to this directory.
+
+Type pip install -e . to install the package that contains the application.
+
+Then type pip install pytest coverage to be able to launch the written unit tests.
+
+Initiliaze the bdd by typing flask --app flaskr init-db
+
+Finally run the application by writting flask --app flaskr --debug run
+
+You should be able to see the web app running!
